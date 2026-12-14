@@ -1,0 +1,5 @@
+seq_last,time_ms,quality,left_c,right_c,right_minus_left_c
+1,250,ok,53,53,0
+3,1250,ok,52,54,2
+5,2250,ok,54,52,-2
+7,3250,movement_suspected,,,
