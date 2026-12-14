@@ -1,0 +1,10 @@
+version: '1.0.0'
+name: 'Thermal Signature'
+description: 'https://raw.githubusercontent.com/jlkreiss/thermal-signature/main/OHWR.md'
+website: 'https://github.com/jlkreiss/thermal-signature'
+licenses: ['CERN-OHL-S-2.0', 'CC-BY-SA-4.0', 'MIT']
+documentation: 'https://github.com/jlkreiss/thermal-signature/blob/main/README.md'
+issues: 'https://github.com/jlkreiss/thermal-signature/issues'
+links:
+  - name: 'Bench test protocol'
+    url: 'https://github.com/jlkreiss/thermal-signature/blob/main/BENCH.md'

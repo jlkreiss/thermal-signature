@@ -1,0 +1,3 @@
+**Thermal Signature (Empreinte thermique)** is an experimental infrared imaging bench from the TRM Open Hardware Studio, part of [The Rebel Marketer](https://therebelmarketer.jlkreiss.com). It is designed to compare the apparent surface cooling of two regions of a cup, not to measure the temperature of the liquid.
+
+The repository includes proposed MLX90640/Pico wiring, candidate acquisition firmware, offline analysis, a reproducible synthetic demo and a bench protocol. Version 0.4 was tested on a desktop with synthetic data; no physical prototype, Pico firmware build or hardware measurement has been verified.
